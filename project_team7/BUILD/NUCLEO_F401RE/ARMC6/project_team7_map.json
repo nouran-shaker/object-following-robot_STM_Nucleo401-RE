@@ -1,0 +1,142 @@
+[
+    {
+        "module": "[lib]\\c_w.l",
+        "size": {
+            ".text": 4202,
+            ".data": 16,
+            ".bss": 348,
+            ".text-delta": 4202,
+            ".data-delta": 16,
+            ".bss-delta": 348
+        }
+    },
+    {
+        "module": "[lib]\\fz_wm.l",
+        "size": {
+            ".text": 1418,
+            ".data": 0,
+            ".bss": 0,
+            ".text-delta": 1418,
+            ".data-delta": 0,
+            ".bss-delta": 0
+        }
+    },
+    {
+        "module": "[lib]\\libcppabi_w.l",
+        "size": {
+            ".text": 44,
+            ".data": 0,
+            ".bss": 0,
+            ".text-delta": 44,
+            ".data-delta": 0,
+            ".bss-delta": 0
+        }
+    },
+    {
+        "module": "anon$$obj.o",
+        "size": {
+            ".text": 32,
+            ".data": 0,
+            ".bss": 1024,
+            ".text-delta": 32,
+            ".data-delta": 0,
+            ".bss-delta": 1024
+        }
+    },
+    {
+        "module": "main.o",
+        "size": {
+            ".text": 1156,
+            ".data": 0,
+            ".bss": 320,
+            ".text-delta": 1156,
+            ".data-delta": 0,
+            ".bss-delta": 320
+        }
+    },
+    {
+        "module": "mbed-os\\cmsis",
+        "size": {
+            ".text": 9708,
+            ".data": 168,
+            ".bss": 6738,
+            ".text-delta": 9708,
+            ".data-delta": 168,
+            ".bss-delta": 6738
+        }
+    },
+    {
+        "module": "mbed-os\\connectivity",
+        "size": {
+            ".text": 431,
+            ".data": 0,
+            ".bss": 0,
+            ".text-delta": 431,
+            ".data-delta": 0,
+            ".bss-delta": 0
+        }
+    },
+    {
+        "module": "mbed-os\\drivers",
+        "size": {
+            ".text": 968,
+            ".data": 0,
+            ".bss": 0,
+            ".text-delta": 968,
+            ".data-delta": 0,
+            ".bss-delta": 0
+        }
+    },
+    {
+        "module": "mbed-os\\hal",
+        "size": {
+            ".text": 1922,
+            ".data": 4,
+            ".bss": 58,
+            ".text-delta": 1922,
+            ".data-delta": 4,
+            ".bss-delta": 58
+        }
+    },
+    {
+        "module": "mbed-os\\platform",
+        "size": {
+            ".text": 7627,
+            ".data": 64,
+            ".bss": 340,
+            ".text-delta": 7627,
+            ".data-delta": 64,
+            ".bss-delta": 340
+        }
+    },
+    {
+        "module": "mbed-os\\rtos",
+        "size": {
+            ".text": 438,
+            ".data": 0,
+            ".bss": 0,
+            ".text-delta": 438,
+            ".data-delta": 0,
+            ".bss-delta": 0
+        }
+    },
+    {
+        "module": "mbed-os\\targets",
+        "size": {
+            ".text": 11345,
+            ".data": 8,
+            ".bss": 980,
+            ".text-delta": 11345,
+            ".data-delta": 8,
+            ".bss-delta": 980
+        }
+    },
+    {
+        "summary": {
+            "static_ram": 10068,
+            "static_ram_delta": 10068,
+            "total_flash": 39551,
+            "total_flash_delta": 39551
+        }
+    }
+]
